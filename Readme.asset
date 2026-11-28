@@ -1,37 +1,24 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fcf7219bab7fe46a1ad266029b2fee19, type: 3}
-  m_Name: Readme
-  m_EditorClassIdentifier: 
-  commonStyle: {fileID: 7433441132597879392, guid: d2c670ece470f4c4fa6712b8dc28a9bb, type: 3}
-  darkStyle: {fileID: 7433441132597879392, guid: 1f902e57f049a7f47986618de93f5ee1, type: 3}
-  lightStyle: {fileID: 7433441132597879392, guid: 69e7ab73923f93149821ac3a88b84856, type: 3}
-  icon: {fileID: 2800000, guid: 727a75301c3d24613a3ebcec4a24c2c8, type: 3}
-  title: URP Empty Template
-  sections:
-  - heading: Welcome to the Universal Render Pipeline
-    text: This template includes the settings and assets you need to start creating with the Universal Render Pipeline.
-    linkText: 
-    url:
-  - heading: URP Documentation
-    text:
-    linkText: Read more about URP
-    url: https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@latest
-  - heading: Forums
-    text:
-    linkText: Get answers and support
-    url: https://forum.unity.com/forums/universal-render-pipeline.383/
-  - heading: Report bugs
-    text:
-    linkText: Submit a report
-    url: https://unity3d.com/unity/qa/bug-reporting
-  loadedLayout: 1
+1.專案截圖
+ 
+2.github連結 :
+https://github.com/a0958295945-sudo/1151VR-HW6-414261369-YUXIANG
+3.youtube連結 :
+https://youtu.be/mcAFVcE435c
+4.說明製作流程和相關操作
+(1)在場警鐘建立一個Cube object，並將其比例壓縮成一塊板子的形狀，並保留Box Collider以偵測滑鼠位置
+(2)調整Main Camera使舞台保持在畫面正中央
+(3)在遊戲中建立自訂標籤apple、bomb
+(4)用Cylinder製作竹籃
+(5)製作掉落物和Perfab
+(6)撰寫四個腳本
+(7)製作使用者介面，顯示剩餘時間和得分
+(8)難度的漸進
+第一階段(45-60秒) :
+產生間隔1.1秒 | 掉落速度 -3.0 | 炸彈比例 10%
+第二階段(45-25秒) :
+產生間隔 0.8秒 | 掉落速度 -5.0 | 炸彈比例 50%
+第三階段(25-10秒) :
+產生間隔 0.6秒 | 掉落速度 -5.0 | 炸彈比例 50%
+第四階段(10-0秒)
+產生間隔 0.4秒 | 掉落速度 -6.5 | 炸彈比例 20% 
+
